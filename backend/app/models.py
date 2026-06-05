@@ -1,9 +1,6 @@
 """Pydantic models for score request validation and response serialization."""
 
-from typing import Literal
-
 from pydantic import BaseModel, field_validator
-
 
 # Accepted values for annual_income_band (spec uses en-dash)
 VALID_INCOME_BANDS = {"<2L", "2–5L", "5–10L", ">10L"}
@@ -64,3 +61,16 @@ class ScoreResponse(BaseModel):
     score: float
     reason_codes: list[str]
     timestamp: str
+
+
+class HistoryItem(BaseModel):
+    """Single entry in the scoring history."""
+
+    request_id: str
+    timestamp: str
+    land_area_acres: float
+    crop_type: str
+    repayment_history_score: float
+    annual_income_band: str
+    score: float
+    reason_codes: list[str]

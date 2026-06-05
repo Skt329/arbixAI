@@ -17,6 +17,7 @@ audit_logger = logging.getLogger("audit")
 audit_logger.setLevel(logging.INFO)
 audit_logger.propagate = False
 
+
 # JSON formatter for structured logging
 class JSONFormatter(logging.Formatter):
     """Format log records as single-line JSON objects."""

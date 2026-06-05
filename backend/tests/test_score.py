@@ -5,7 +5,6 @@ Covers:
   - Validation errors: negative land area, invalid income band, missing field, empty crop
 """
 
-import pytest
 from fastapi.testclient import TestClient
 
 from app.main import app
