@@ -19,7 +19,7 @@ A small end-to-end credit scoring application built for the **Arbix AI Full-Stac
 ```bash
 cd backend
 pip install -r requirements.txt
-uvicorn app.main:app --reload
+python -m uvicorn app.main:app --reload
 ```
 
 The API runs at `http://localhost:8000`. Auto-generated docs at `http://localhost:8000/docs`.
